@@ -1,0 +1,17 @@
+# Obsidian: keep shared settings (app.json), ignore personal state
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/cache/
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/appearance.json
+.obsidian/graph.json
+.trash/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local archives
+*.zip
