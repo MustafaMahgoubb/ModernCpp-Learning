@@ -16,10 +16,10 @@ Every note explains **what happens in memory** (layouts, vtables, constructor or
 | 07 | [Memory Management – Part II](07-Memory-Management-Part-II/README.md) | ✅ 5 notes |
 | 08 | [More C++ Goodies](08-More-Cpp-Goodies/README.md) | ✅ 8 notes |
 | 09 | [Object Oriented Programming](09-Object-Oriented-Programming/README.md) | ✅ 11 notes |
-| 10 | Exception Handling | ⏳ |
-| 11 | File Input & Output | ⏳ |
+| 10 | [Exception Handling](10-Exception-Handling/README.md) | ✅ 5 notes |
+| 11 | [File Input & Output](11-File-Input-and-Output/README.md) | ✅ 6 notes |
 | 12 | [Templates](12-Templates/README.md) | ✅ 10 notes |
-| 13 | Lambda Expressions (C++11) | ⏳ |
+| 13 | [Lambda Expressions (C++11)](13-Lambda-Expressions/README.md) | ✅ 6 notes |
 | 14 | Standard Template Library | ⏳ |
 | 15 | C++ Concurrency | ⏳ |
 | 16 | C++17 Core Language Features | ⏳ |
