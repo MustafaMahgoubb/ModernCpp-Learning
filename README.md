@@ -21,7 +21,7 @@ Every note explains **what happens in memory** (layouts, vtables, constructor or
 | 12 | [Templates](12-Templates/README.md) | ✅ 10 notes |
 | 13 | [Lambda Expressions (C++11)](13-Lambda-Expressions/README.md) | ✅ 6 notes |
 | 14 | Standard Template Library | ⏳ |
-| 15 | C++ Concurrency | ⏳ |
+| 15 | [C++ Concurrency](15-Cpp-Concurrency/README.md) | ✅ 7 notes |
 | 16 | C++17 Core Language Features | ⏳ |
 | 17 | C++17 Template Features | ⏳ |
 | 18 | C++17 Standard Library Components | ⏳ |
